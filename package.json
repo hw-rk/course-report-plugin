@@ -1,0 +1,12 @@
+{
+  "name": "course-report-plugin",
+  "version": "0.1.0",
+  "description": "Claude Code plugin for Chinese course reports, DOCX export, and figure layout automation.",
+  "private": true,
+  "scripts": {
+    "preflight": "bash scripts/preflight.sh",
+    "smoke": "bash scripts/smoke_test.sh"
+  },
+  "dependencies": { "docx": "^9.0.0" },
+  "devDependencies": {}
+}

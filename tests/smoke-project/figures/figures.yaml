@@ -1,0 +1,7 @@
+figures:
+  - id: fig-01
+    source: figures/original/example.png
+    processed: figures/processed/fig-01.png
+    caption: "测试图片"
+    width_cm: 10
+    align: center

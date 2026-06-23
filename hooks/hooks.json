@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '[course-report-plugin] loaded. Use /course-report-plugin:export-docx or /course-report-plugin:audit-citations when needed.'"
+          }
+        ]
+      }
+    ]
+  }
+}

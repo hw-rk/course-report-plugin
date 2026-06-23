@@ -1,0 +1,43 @@
+# OS / editor
+.DS_Store
+.vscode/settings.json
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Build outputs
+outputs/
+output/
+build/
+dist/
+tmp/
+temp/
+build_report.md
+
+# Generated documents
+*.docx
+*.pdf
+*.tmp
+*.bak.docx
+
+# Keep template reference docx if needed
+!templates/reference.docx
+
+# Logs
+*.log
+
+# Secrets / local config
+.env
+.env.*
+secrets/
+*.key
+*.pem
+.claude/settings.local.json
+CLAUDE.local.md
